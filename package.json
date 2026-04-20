@@ -8,12 +8,16 @@
     "upgrade": "remotion upgrade"
   },
   "dependencies": {
-    "@remotion/cli": "4.0.0",
-    "@remotion/google-fonts": "4.0.0",
+    "@remotion/animation-utils": "^4.0.448",
+    "@remotion/cli": "^4.0.448",
+    "@remotion/google-fonts": "^4.0.448",
+    "@remotion/media-utils": "^4.0.448",
+    "@remotion/renderer": "^4.0.448",
+    "@remotion/shapes": "^4.0.448",
+    "@supabase/supabase-js": "^2.103.3",
     "react": "18.3.1",
     "react-dom": "18.3.1",
-    "remotion": "4.0.0",
-    "@supabase/supabase-js": "^2.49.4"
+    "remotion": "^4.0.448"
   },
   "devDependencies": {
     "@types/react": "^18.3.1",
